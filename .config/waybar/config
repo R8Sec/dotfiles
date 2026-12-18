@@ -2,15 +2,15 @@
   "reload_style_on_change": true,
   "layer": "top",
   "position": "top",
-  "height": 32,
-  "margin": 10,
+  "height": 30,
+  "margin": 0,
 
   "modules-left": [
-    "sway/workspaces",
+    "sway/workspaces"
   ],
 
   "modules-center": [
-    "clock",
+    "clock"
   ],
 
   "modules-right": [
@@ -18,7 +18,7 @@
     "memory",
     "cpu",
     "network",
-    "battery",
+    "battery"
   ],
 
   "sway/workspaces": {
@@ -56,23 +56,15 @@
 
   "network": {
     "interval": 5,
-    "format-wifi": "{ifname} {ipaddr} |",
-    "format-ethernet": "{ifname} {ipaddr} |",
-    "format-disconnected": "disconnected |"
+    "format-wifi": "{ifname} {ipaddr}",
+    "format-ethernet": "{ifname} {ipaddr}",
+    "format-disconnected": "disconnected"
   },
 
   "clock": {
     "interval": 1,
     "format": "{:%H:%M:%S}",
     "format-alt": "{:%Y-%m-%d %H:%M:%S}"
-  },
-
-  "battery": {
-      "interval": 1,
-      "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
-      "format-charging": "󰂄 {capacity}%",
-      "format-plugged": " {capacity}%",
-      "format": "{icon} {capacity}%",
   },
 
   "tray": {
